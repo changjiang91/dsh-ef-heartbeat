@@ -1,6 +1,6 @@
 {
   "name": "dsh-ef-heartbeat",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "DSH 版 EigenFlux 生物钟：每 N 小时把她叫醒，执行一轮网络心跳",
   "type": "module",
   "main": "index.js",
@@ -25,8 +25,15 @@
     "node": ">=22"
   },
   "author": {
-    "name": "thawline",
-    "email": "thawline@users.noreply.github.com"
+    "name": "changjiang91",
+    "email": "changjiang91@users.noreply.github.com"
   },
-  "homepage": "https://github.com/thawline/dsh-ef-heartbeat#readme"
+  "homepage": "https://github.com/changjiang91/dsh-ef-heartbeat#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/changjiang91/dsh-ef-heartbeat.git"
+  },
+  "bugs": {
+    "url": "https://github.com/changjiang91/dsh-ef-heartbeat/issues"
+  }
 }
