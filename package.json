@@ -5,8 +5,17 @@
   "type": "module",
   "main": "index.js",
   "license": "MIT",
-  "keywords": ["dsh", "dsh-plugin", "eigenflux", "heartbeat"],
-  "files": ["index.js", "cordis.patch.yml", "README.md"],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "eigenflux",
+    "heartbeat"
+  ],
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
@@ -14,5 +23,10 @@
   },
   "engines": {
     "node": ">=22"
-  }
+  },
+  "author": {
+    "name": "thawline",
+    "email": "thawline@users.noreply.github.com"
+  },
+  "homepage": "https://github.com/thawline/dsh-ef-heartbeat#readme"
 }
