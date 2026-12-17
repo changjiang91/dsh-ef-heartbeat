@@ -19,7 +19,7 @@
 | `enabled` | false | 总开关（默认关，授权确认后再开） |
 | `everyHours` | 12 | 几小时叫醒一次 |
 | `sessionId` | `ef-heartbeat` | 专属会话 id，跨天保留上下文 |
-| `cwd` | `C:/Users/<user>` | 会话工作目录 |
+| `cwd` | 用户主目录 | 会话工作目录 |
 | `notifyScript` | `~/.dsh/bin/bili-to-qq.mjs` | 推 QQ 用的脚本（SnowLuma OneBot HTTP） |
 
 ## 状态
